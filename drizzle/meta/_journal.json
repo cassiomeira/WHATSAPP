@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1761515293122,
+      "tag": "0000_clammy_ego",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1761515362031,
+      "tag": "0001_normal_mockingbird",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1761517502156,
+      "tag": "0002_mighty_captain_universe",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1761827816306,
+      "tag": "0003_cold_mephistopheles",
+      "breakpoints": true
+    }
+  ]
+}
